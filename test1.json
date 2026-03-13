@@ -1,0 +1,32 @@
+[
+    {
+        "ausdauer": 0.0,
+        "drachenArt": "Nachtschatten",
+        "drachenName": "Henrik",
+        "drachenPreis": 5100.0,
+        "erholung": 1.75,
+        "geschwindigkeit": 160.0,
+        "meinPlayer": "Jan",
+        "reiseplaene": [
+            {
+                "name": "Reiseplan 1",
+                "passagiere": [
+                    "Max"
+                ],
+                "reiseabschnitte": [
+                    {
+                        "abfahrt": "Heute",
+                        "ankunft": "Morgen",
+                        "entfernung": 100.0,
+                        "flugNummer": 1,
+                        "preis": 75.0,
+                        "reiseNummer": 1000,
+                        "typ": "drachenflug",
+                        "ziel": "Hda"
+                    }
+                ],
+                "reiseplanNummer": 1
+            }
+        ]
+    }
+]
